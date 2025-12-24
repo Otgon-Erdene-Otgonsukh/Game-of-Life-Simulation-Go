@@ -1,4 +1,7 @@
 # Game of Life simulation with linux SDL in Go
+
+<p><img src="https://github.com/user-attachments/assets/3628d9a1-6e1f-47b6-b4af-895ecfea3c3f" width="300"/></p>
+
 ## Description
 This project is derived from a concurrent programming coursework given in the second year course "Computer Systems A" in University of Bristol. The project setup and the `go.mod` files were created by the teaching unit of the course and should not be credited to me. The part i have written and implemented is the main game of logic for the `Concurrent-version` and the server code and the broker code for the `Distributed-version` and `Distributed-server`. The rest is credited to the staff at University of Bristol.
 
